@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (img && lightbox && lightboxImg) {
         lightboxImg.src = img.src;
         lightboxImg.alt = img.alt;
-        lightbox.classList.add('active');
+        lightbox.classList.add('open');
         document.body.style.overflow = 'hidden';
       }
     });
@@ -162,7 +162,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function closeLightbox() {
-    if (lightbox) lightbox.classList.remove('active');
+    if (lightbox) lightbox.classList.remove('open');
     document.body.style.overflow = '';
   }
 
